@@ -27,7 +27,7 @@ ctx_in =
                                                                                                                                                                                                                                       
 output_dir =                                                                                                                                                                                                                          
                                                                                                                                                                                                                                       
-    '/home/ccconlin/Working/refactor/t2_dcms'
+    '/example/path/to/output/directory'
 
 >> ref_dcminfo                                                                                                                                                                                                                        
                                                                                                                                                                                                                                       
